@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CalculadorPi/CalculadorPi.csproj" />
+  <Project Path="SeriesApp/SeriesApp.csproj" />
+</Solution>
